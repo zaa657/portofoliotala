@@ -197,3 +197,12 @@ navList.addEventListener('click', (e) => {
         navList.classList.remove('active');
     }
 });
+
+const form = document.querySelector(".contact-form");
+
+  form.addEventListener("submit", function (e) {
+    // Formspree tetap jalan, tidak kita block
+    setTimeout(() => {
+      form.reset(); // kosongkan form setelah terkirim
+    }, 500); // beri delay biar Formspree sempat kirimkan request
+  });
